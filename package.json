@@ -1,0 +1,1 @@
+{"description":"VPS Cloud Generator — buat VPS Railway (SSH) & Wokku Cloud (Web Terminal) dari browser","engines":{"node":">=18"},"main":"server.js","name":"vps-cloud-generator","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
